@@ -3,7 +3,7 @@
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>Microsoft Azure</b>
-  - [Configuring Active Directory within Azure VMs](https://github.com/Markantonio501/configure-ad)
+  - [Configuring Active Directory within Azure VMs]([https://github.com/Markantonio501/configure-ad](https://github.com/Markantonio501/My-Active-Directory-Scenario))
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Markantonio501/azure-network-protocols)
  
  <h2> My Learning:</h2>

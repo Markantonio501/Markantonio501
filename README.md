@@ -10,4 +10,7 @@
   - [Configuring Active Directory within Azure VMs](https://github.com/Markantonio501/configure-ad)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Markantonio501/azure-network-protocols)
  
- <h2> My Daily Learning:</h2>
+ <h2> My Learning:</h2>
+ Setting up home media server, using jellyfin, IOS Infuse application
+ Network+
+ Wanting to set up a NAS

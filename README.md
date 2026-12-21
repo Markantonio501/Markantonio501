@@ -6,7 +6,7 @@
   - [Configuring Active Directory within Azure VMs]([https://github.com/Markantonio501/configure-ad](https://github.com/Markantonio501/My-Active-Directory-Scenario)
  
 - <b>Microsoft Azure</b>
-  - [Configuring Active Directory within Azure VMs]([https://github.com/Markantonio501/configure-ad](https://github.com/Markantonio501/My-Active-Directory-Scenario)
+  - [Installation of OSticket](github.com/Markantonio501/osticket-prereqs)
   
  
  <h2> My Learning:</h2>
